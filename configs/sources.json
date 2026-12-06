@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "provider": "World Bank",
+    "dataset": "World Development Indicators",
+    "version": "legacy-20261205",
+    "path": "library/world-bank/wdi/legacy-20261205/raw/WDICSV.csv",
+    "path_relative_to": "DATASETS_ROOT",
+    "sha256": "3cda0e5e40c52cc98346bd675be0d568ca377dda886819d0f1cf8eae7151f623",
+    "access_mode": "read_only_by_pipeline_design"
+  },
+  "selection": {
+    "start_year": 2000,
+    "end_year": 2023,
+    "indicators": [
+      "SE.XPD.TOTL.GD.ZS",
+      "SE.SEC.ENRR",
+      "NY.GDP.PCAP.PP.KD",
+      "NY.GDP.MKTP.KD.ZG"
+    ],
+    "entity_scope": "all_source_entities_initially"
+  },
+  "quality": {
+    "preserve_missing_values": true,
+    "require_unique_keys": true,
+    "require_nonempty_entity_codes": true,
+    "separate_countries_and_aggregates": true
+  }
+}

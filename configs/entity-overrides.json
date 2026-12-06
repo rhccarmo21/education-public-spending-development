@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-12-06",
+  "overrides": {
+    "FCS": {
+      "expected_name": "Fragile and conflict affected situations",
+      "previous_type": "unresolved",
+      "entity_type": "aggregate",
+      "source": "World Bank WDI Metadata Glossary",
+      "source_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/FCS",
+      "reason": "Official glossary identifies FCS as an aggregate.",
+      "historical_membership_inferred": false
+    }
+  }
+}
